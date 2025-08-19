@@ -1,0 +1,8 @@
+# Crontab configuration for Notion Article Summarizer
+# Add this to your crontab by running: crontab -e
+
+# Run every 4 hours (at 00:00, 04:00, 08:00, 12:00, 16:00, 20:00)
+0 */4 * * * cd /mnt/c/Users/mano.kalathil/notion-summarizer && .venv/Scripts/python.exe notion_summarizer.py >> /mnt/c/Users/mano.kalathil/notion-summarizer/cron.log 2>&1
+
+# Alternative: Run every 4 hours starting from a specific time
+# 0 2,6,10,14,18,22 * * * cd /mnt/c/Users/mano.kalathil/notion-summarizer && .venv/Scripts/python.exe notion_summarizer.py >> /mnt/c/Users/mano.kalathil/notion-summarizer/cron.log 2>&1
